@@ -4,5 +4,5 @@ SurfaceHDLib is a product created by Glass, to make more GamePads compatible wit
 # Functions for SurfaceHDLib for Air (MainLibrary)
 Method | Syntax | Description
 --- | --- | ---
-`bukkit` | Short cut to [org.bukkit.Bukkit](http://jd.bukkit.org/rb/apidocs/org/bukkit/Bukkit.html) | q1
+`Version` | _G.surface.Version() | Find out the version of SurfaceHD with versions of the components in it.
 
