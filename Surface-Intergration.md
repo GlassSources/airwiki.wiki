@@ -10,7 +10,7 @@ GamepadCheck | `_G.surface.GamepadCheck()` | If gamepad is on, it will return tr
 DisconnectEvent | `_G.surface.onDisconnect()` | Will return a bool value for the status of the disconnection of the GamePad.
 ConnectEvent | `_G.surface.onConnect()` | Will also return a bool value for the status of connection of the GamePad.
 FindSupportKeys | `_G.surface.GamepadButtonSupportCheck(enum)` | Returns a string of the compatible keys of the Gamepad.
-GetGamepadState | `_G.surface.GetGamepadState(enum) | Returns a value of the Gamepad's state.
+GetGamepadState | `_G.surface.GetGamepadState(enum)` | Returns a value of the Gamepad's state.
 
 ## Methods for Surface (RawLib)
 
