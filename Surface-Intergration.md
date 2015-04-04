@@ -14,4 +14,5 @@ GetGamepadState | `_G.surface.GetGamepadState(enum)` | Returns a value of the Ga
 
 ## Methods for Surface (RawLib)
 Method | Syntax | Description
+--- | --- | ---
 test | `t` | hi
