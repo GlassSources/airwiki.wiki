@@ -13,4 +13,5 @@ FindSupportKeys | `_G.surface.GamepadButtonSupportCheck(enum)` | Returns a strin
 GetGamepadState | `_G.surface.GetGamepadState(enum)` | Returns a value of the Gamepad's state.
 
 ## Methods for Surface (RawLib)
-
+Method | Syntax | Description
+test | `t` | hi
