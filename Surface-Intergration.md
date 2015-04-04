@@ -16,4 +16,4 @@ GetGamepadState | `_G.surface.GetGamepadState(enum)` | Returns a value of the Ga
 Method | Syntax | Description
 --- | --- | ---
 AboutRawLib | `_G.rawSurface.About()` | This returns a string, in which tells you about rawLib.
-RawVersion | `_G.rawSurface.Version() | Returns a raw version of only Surface's version.
+RawVersion | `_G.rawSurface.Version()` | Returns a raw version of only Surface's version.
