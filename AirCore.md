@@ -16,4 +16,9 @@ AudioConfig | `_G.air.audioConfig(location, value)` | For lazy people or beginne
 Destroy | `_G.air.Destroy(location)` | A classic function, this was added for a joke. But, either way it's quite useful!
 
 ## AirCore Methods (RawLib)
+Method | Syntax | Description
+--- | --- | ---
+GetLicenseName | `_G.rawAir.GetLicenseName()` | Returns the license's name.
+GetAPIVersion | `_G.rawAir.GetAPIVersion()` | Returns only AirCore's raw version.
+
 
