@@ -13,5 +13,7 @@ MoveUX | `_G.air.moveUX(locationofgui, position, tweenconfig)` | Make your GUI m
 newInstance | `_G.air.instanceNew(location, instance)` | Creates a new instance, very useful feature for everyone.
 SizeUX | `_G.air.sizeUX(size, location, position, tweenvalue)` | A efficent way to size your UIs with tons of customizations in hand. 
 AudioConfig | `_G.air.audioConfig(location, value)` | For lazy people or beginners, this is a easy way to configure your audio file.
-Destroy | `_G.air.Destroy(location) | A classic function, this was added for a joke. But, either way it's quite useful!
+Destroy | `_G.air.Destroy(location)` | A classic function, this was added for a joke. But, either way it's quite useful!
+
+## AirCore Methods (RawLib)
 
